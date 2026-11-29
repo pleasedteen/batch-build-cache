@@ -1,0 +1,16 @@
+{
+  "name": "local-build-cache",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local incremental build cache with multi-process safe, transactional batch publish/read",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "verify": "npm run build && node dist/verify/coordinator.js",
+    "cli": "npm run build && node dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3"
+  }
+}
